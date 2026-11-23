@@ -1,249 +1,249 @@
 {
-  "fetchedAt": "2026-11-16T19:27:45.071Z",
+  "fetchedAt": "2026-11-23T21:05:55.558Z",
   "entries": [
     {
       "source": "huggingface",
-      "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "title": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "score": 2998.1
+      "id": "tencent/Hy4-flash",
+      "title": "tencent/Hy4-flash",
+      "url": "https://huggingface.co/tencent/Hy4-flash",
+      "score": 219.5
+    },
+    {
+      "source": "huggingface",
+      "id": "sensenova/SenseNova-Loop-9B",
+      "title": "sensenova/SenseNova-Loop-9B",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+      "score": 202.5
     },
     {
       "source": "hackernews",
-      "id": "50454625",
-      "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
-      "url": "https://github.com/FrigadeHQ/yogurt",
-      "score": 305
+      "id": "50562320",
+      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+      "url": "https://github.com/onlook-dev/onlook/",
+      "score": 125
     },
     {
       "source": "huggingface",
-      "id": "moonshotai/Kimi-K3.1-Pro",
-      "title": "moonshotai/Kimi-K3.1-Pro",
-      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "score": 273
+      "id": "maxwell-model/Maxwell-V1-Flash",
+      "title": "maxwell-model/Maxwell-V1-Flash",
+      "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
+      "score": 119
     },
     {
       "source": "huggingface",
-      "id": "NousResearch/Arete-27B",
-      "title": "NousResearch/Arete-27B",
-      "url": "https://huggingface.co/NousResearch/Arete-27B",
-      "score": 271
+      "id": "inclusionAI/LingSante-3.1-flash",
+      "title": "inclusionAI/LingSante-3.1-flash",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "score": 91
     },
     {
       "source": "huggingface",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "score": 235
+      "score": 84.5
     },
     {
       "source": "huggingface",
-      "id": "Edge0/Edge0-145B-NVFP4",
-      "title": "Edge0/Edge0-145B-NVFP4",
-      "url": "https://huggingface.co/Edge0/Edge0-145B-NVFP4",
-      "score": 146
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "score": 77.5
     },
     {
       "source": "huggingface",
-      "id": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-      "title": "AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF",
-      "score": 131.6
+      "id": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "title": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "score": 54.5
     },
     {
       "source": "huggingface",
-      "id": "meituan-longcat/LongCat-2.5",
-      "title": "meituan-longcat/LongCat-2.5",
-      "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
-      "score": 117
+      "id": "microsoft/Aion-1.0-Instruct-2.3B",
+      "title": "microsoft/Aion-1.0-Instruct-2.3B",
+      "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+      "score": 54.5
     },
     {
       "source": "huggingface",
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "title": "meta-llama/Meta-Llama-3-8B-Instruct",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "score": 113
+      "score": 51
+    },
+    {
+      "source": "huggingface",
+      "id": "sensenova/SenseNova-Loop-9B-GGUF",
+      "title": "sensenova/SenseNova-Loop-9B-GGUF",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B-GGUF",
+      "score": 48
+    },
+    {
+      "source": "huggingface",
+      "id": "MemTensor/MemT-1.0-Pro",
+      "title": "MemTensor/MemT-1.0-Pro",
+      "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro",
+      "score": 47
+    },
+    {
+      "source": "huggingface",
+      "id": "moonshotai/Kimi-K3.1-Pro",
+      "title": "moonshotai/Kimi-K3.1-Pro",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "score": 46.5
+    },
+    {
+      "source": "huggingface",
+      "id": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "title": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "url": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
+      "score": 43
     },
     {
       "source": "huggingface",
       "id": "LiquidAI/LFM3-1.7B",
       "title": "LiquidAI/LFM3-1.7B",
       "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-      "score": 102
+      "score": 39.5
     },
     {
       "source": "huggingface",
-      "id": "KRAFTON/Raon-1-nano",
-      "title": "KRAFTON/Raon-1-nano",
-      "url": "https://huggingface.co/KRAFTON/Raon-1-nano",
-      "score": 99
-    },
-    {
-      "source": "huggingface",
-      "id": "MinimaLabs/KLM-1.6",
-      "title": "MinimaLabs/KLM-1.6",
-      "url": "https://huggingface.co/MinimaLabs/KLM-1.6",
-      "score": 98
-    },
-    {
-      "source": "huggingface",
-      "id": "Edge0/Edge0-145B-q3k",
-      "title": "Edge0/Edge0-145B-q3k",
-      "url": "https://huggingface.co/Edge0/Edge0-145B-q3k",
-      "score": 91
-    },
-    {
-      "source": "huggingface",
-      "id": "taobao-mnn/MNN-Pocket-0.3B",
-      "title": "taobao-mnn/MNN-Pocket-0.3B",
-      "url": "https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B",
-      "score": 80
-    },
-    {
-      "source": "huggingface",
-      "id": "MiniMaxAI/MiniMax-H3-Image-PE",
-      "title": "MiniMaxAI/MiniMax-H3-Image-PE",
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE",
-      "score": 79
-    },
-    {
-      "source": "huggingface",
-      "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
-      "title": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
-      "url": "https://huggingface.co/xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
-      "score": 67.19999999999999
+      "id": "Aleph-Alpha/Kolibri-1.1",
+      "title": "Aleph-Alpha/Kolibri-1.1",
+      "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+      "score": 34
     },
     {
       "source": "hackernews",
-      "id": "50510760",
-      "title": "Show HN: Minute – An Offline Meeting Notetaker Using Local LLMs",
-      "url": "https://minutenotes.app/",
-      "score": 10
+      "id": "50565176",
+      "title": "I benchmarked 22 local LLMs looking for the Qwen 3.8 35B we didn't get",
+      "url": "https://sevangelatos.github.io/spiruxbench-results/blog/",
+      "score": 7
     },
     {
       "source": "hackernews",
-      "id": "50438931",
-      "title": "Show HN: Tokspur a 3x faster open source inference engine for Macs",
-      "url": "https://github.com/san-digital/tokspur",
+      "id": "50603421",
+      "title": "Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks",
+      "url": "https://www.taskless.io/",
+      "score": 7
+    },
+    {
+      "source": "hackernews",
+      "id": "50604195",
+      "title": "Show HN: Gall – Inkling 2 Mini on 24GB M2, frees RAM between messages",
+      "url": "https://github.com/ltrgoddard/gall",
+      "score": 7
+    },
+    {
+      "source": "hackernews",
+      "id": "50601881",
+      "title": "Show HN: Gitfold – every Git branch as a folder, ready in a second",
+      "url": "https://github.com/pkukielka/gitfold",
+      "score": 5
+    },
+    {
+      "source": "hackernews",
+      "id": "50526444",
+      "title": "Claude's Workbench – Claude architects and reviews, local LLMs write the code",
+      "url": "https://github.com/a-schaefers/claudes-workbench",
       "score": 4
     },
     {
       "source": "hackernews",
-      "id": "50507341",
-      "title": "Show HN: A local-first AI agent for the desktop, no Electron, any LLM endpoint",
-      "url": "https://github.com/Scronkfinkle/byob",
-      "score": 4
-    },
-    {
-      "source": "hackernews",
-      "id": "50448400",
-      "title": "Show HN: Rystic – Stateful Local Simulators of Slack, GitHub and Linear",
-      "url": "https://www.rystic.ai",
-      "score": 4
-    },
-    {
-      "source": "hackernews",
-      "id": "50483930",
-      "title": "I built a tool to find local LLMs that fit your hardware",
-      "url": "https://thinkidiot.com/tools/local-model-finder",
+      "id": "50530840",
+      "title": "Show HN: Solipsist – Local Only Notes + Pi agents",
+      "url": "https://solipsist.sh/",
       "score": 3
     },
     {
       "source": "hackernews",
-      "id": "50456509",
-      "title": "Show HN: Anathem – local memory for coding agents, no LLM and no daemon",
-      "url": "https://gitlab.com/__alexander__/anathem",
+      "id": "50539204",
+      "title": "Show HN: DecksMD – local first, Markdown flashcards app and plugin for Obsidian",
+      "url": "https://decksmd.app/",
       "score": 3
     },
     {
       "source": "hackernews",
-      "id": "50456646",
-      "title": "Inside Llama.cpp: How Local LLMs Run on Your Hardware [video]",
-      "url": "https://www.youtube.com/watch?v=saXrLnzWTD0",
+      "id": "50615035",
+      "title": "Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine",
+      "url": "https://github.com/xhjkl/please",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50514264",
-      "title": "Show HN: OpenButterfly – Tracking the environmental impact of the AI ecosystem",
-      "url": "https://openbutterfly.com",
+      "id": "50570496",
+      "title": "I benchmarked 22 local LLMs looking for the Qwen 3.8 35B we didn't get",
+      "url": "https://sevangelatos.github.io/spiruxbench-results/blog/",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50446007",
-      "title": "Show HN: Cloakroom – Keeps secrets away from agents",
-      "url": "https://github.com/shanjeevrajendran/cloakroom",
+      "id": "50570046",
+      "title": "Giraffebench 1.0 – The quality of local and cloud LLMs in a way you can see",
+      "url": "https://keno303.github.io/giraffebench/index.html",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50472951",
-      "title": "Building a Steam Tag Analyzer That Runs in the Browser",
-      "url": "https://apanasik.com/blog/building-steam-tag-analyzer-and-local-llms/",
+      "id": "50590286",
+      "title": "Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.06257",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50469853",
-      "title": "Show HN: ReadyStack.dev – Bit-for-bit reproducible OSS containers",
-      "url": "https://news.ycombinator.com/item?id=50469853",
+      "id": "50594339",
+      "title": "Kvdiff – Local proxy showing the byte breaking your LLM prompt cache",
+      "url": "https://github.com/flipcyde101/kvdiff",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50448161",
-      "title": "Show HN: PeepNote – Local desktop notes for saving and reusing LLM responses",
-      "url": "https://github.com/OddlyGoods/peep-note",
+      "id": "50595962",
+      "title": "Two Hands in a Local Box – SQLite state gating and negative provenance for LLMs",
+      "url": "https://github.com/HenryOscarArthurMcDonald/two-hands-local-box",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50479186",
-      "title": "Show HN: Chap – Meeting notes from live captions (no bot) with any LLM or agent",
-      "url": "https://chatpanel.net/",
-      "score": 2
-    },
-    {
-      "source": "hackernews",
-      "id": "50439591",
-      "title": "Show HN: AI Vision Index, private tests of how well 36 AI models see",
-      "url": "https://aivisionindex.com/",
-      "score": 2
-    },
-    {
-      "source": "hackernews",
-      "id": "50488267",
-      "title": "MapNet: Live, permission-aware retrieval for local LLMs",
-      "url": "https://github.com/devinvok/MapNet",
+      "id": "50542464",
+      "title": "An agent skill for hill-climbing the speed of a local LLM server",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skil",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50446310",
-      "title": "Satori – Offline Android voice notes with on-device STT and local LLMs",
-      "url": "https://github.com/TinkeringDao/satori",
+      "id": "50610623",
+      "title": "Show HN: Make small local LLMs reliable agents by moving planning into code",
+      "url": "https://github.com/ikaushik817-art/local-ai-tool-engine",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50439671",
-      "title": "Show HN: Simstim – local call transcription on Mac into .md files",
-      "url": "https://github.com/pgrekovich/simstim",
+      "id": "50532006",
+      "title": "Mino – Hackable ROS 2 robot with on-device stereo vision and a local LLM",
+      "url": "https://mino.bot",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50460951",
-      "title": "Keeping names, emails and phone numbers out of LLM prompts with a local proxy",
-      "url": "https://github.com/rmpmrepo1278/swapback",
+      "id": "50599916",
+      "title": "Honey, We Have Claude at Home",
+      "url": "https://yudhanjaya.com/docs/experiments/local-llms-experiments/",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50454344",
-      "title": "Show HN: EarthData – find places to visit or live that match what you care about",
-      "url": "https://earthdata.io/en",
+      "id": "50608905",
+      "title": "Show HN: PromptShield – Local reversible secret/PII redactor for LLM prompts",
+      "url": "https://hxu129.github.io/scholarcraft-tools/promptshield/index.html",
+      "score": 1
+    },
+    {
+      "source": "hackernews",
+      "id": "50562818",
+      "title": "Show HN: Local Graph for Your Agents",
+      "url": "https://github.com/vmikhailov/cypher-mcp",
       "score": 1
     }
   ]
