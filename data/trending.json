@@ -1,249 +1,249 @@
 {
-  "fetchedAt": "2026-11-23T21:05:55.558Z",
+  "fetchedAt": "2026-11-30T22:16:57.881Z",
   "entries": [
     {
       "source": "huggingface",
-      "id": "tencent/Hy4-flash",
-      "title": "tencent/Hy4-flash",
-      "url": "https://huggingface.co/tencent/Hy4-flash",
-      "score": 219.5
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "score": 797
     },
     {
       "source": "huggingface",
-      "id": "sensenova/SenseNova-Loop-9B",
-      "title": "sensenova/SenseNova-Loop-9B",
-      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
-      "score": 202.5
-    },
-    {
-      "source": "hackernews",
-      "id": "50562320",
-      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "url": "https://github.com/onlook-dev/onlook/",
-      "score": 125
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "score": 342
     },
     {
       "source": "huggingface",
-      "id": "maxwell-model/Maxwell-V1-Flash",
-      "title": "maxwell-model/Maxwell-V1-Flash",
-      "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash",
-      "score": 119
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "score": 165
     },
     {
       "source": "huggingface",
-      "id": "inclusionAI/LingSante-3.1-flash",
-      "title": "inclusionAI/LingSante-3.1-flash",
-      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-      "score": 91
+      "id": "baidu/ERNIE-5.5-Flash-Preview",
+      "title": "baidu/ERNIE-5.5-Flash-Preview",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "score": 133
+    },
+    {
+      "source": "huggingface",
+      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "title": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "score": 104
+    },
+    {
+      "source": "huggingface",
+      "id": "XingChen-AGI/Xing4.1-Preview-NVFP4",
+      "title": "XingChen-AGI/Xing4.1-Preview-NVFP4",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
+      "score": 78.5
+    },
+    {
+      "source": "huggingface",
+      "id": "KRAFTON/Raon-1-mini",
+      "title": "KRAFTON/Raon-1-mini",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "score": 78
     },
     {
       "source": "huggingface",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "score": 84.5
+      "score": 73.5
     },
     {
       "source": "huggingface",
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-      "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-      "score": 77.5
+      "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "title": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "score": 69
     },
     {
       "source": "huggingface",
-      "id": "OVHaiLLM/Olala-v1.0-mini-7A1B",
-      "title": "OVHaiLLM/Olala-v1.0-mini-7A1B",
-      "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
-      "score": 54.5
+      "id": "ai-sage/GigaChat4-708B-A41B",
+      "title": "ai-sage/GigaChat4-708B-A41B",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "score": 61.5
     },
     {
       "source": "huggingface",
-      "id": "microsoft/Aion-1.0-Instruct-2.3B",
-      "title": "microsoft/Aion-1.0-Instruct-2.3B",
-      "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
-      "score": 54.5
-    },
-    {
-      "source": "huggingface",
-      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "title": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "score": 51
-    },
-    {
-      "source": "huggingface",
-      "id": "sensenova/SenseNova-Loop-9B-GGUF",
-      "title": "sensenova/SenseNova-Loop-9B-GGUF",
-      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B-GGUF",
-      "score": 48
-    },
-    {
-      "source": "huggingface",
-      "id": "MemTensor/MemT-1.0-Pro",
-      "title": "MemTensor/MemT-1.0-Pro",
-      "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro",
-      "score": 47
-    },
-    {
-      "source": "huggingface",
-      "id": "moonshotai/Kimi-K3.1-Pro",
-      "title": "moonshotai/Kimi-K3.1-Pro",
-      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "score": 46.5
-    },
-    {
-      "source": "huggingface",
-      "id": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-      "title": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-      "url": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-      "score": 43
-    },
-    {
-      "source": "huggingface",
-      "id": "LiquidAI/LFM3-1.7B",
-      "title": "LiquidAI/LFM3-1.7B",
-      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-      "score": 39.5
+      "id": "sensenova/SenseNova-Loop-9B",
+      "title": "sensenova/SenseNova-Loop-9B",
+      "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+      "score": 58.5
     },
     {
       "source": "huggingface",
       "id": "Aleph-Alpha/Kolibri-1.1",
       "title": "Aleph-Alpha/Kolibri-1.1",
       "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
-      "score": 34
+      "score": 52
+    },
+    {
+      "source": "huggingface",
+      "id": "ai-sage/GigaChat4-37B-A4B",
+      "title": "ai-sage/GigaChat4-37B-A4B",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+      "score": 51.5
+    },
+    {
+      "source": "huggingface",
+      "id": "ai-sage/GigaChat4-37B-A4B-GGUF",
+      "title": "ai-sage/GigaChat4-37B-A4B-GGUF",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF",
+      "score": 50.5
+    },
+    {
+      "source": "huggingface",
+      "id": "tencent/Hy-MT3-30B-A3B",
+      "title": "tencent/Hy-MT3-30B-A3B",
+      "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
+      "score": 48
     },
     {
       "source": "hackernews",
-      "id": "50565176",
-      "title": "I benchmarked 22 local LLMs looking for the Qwen 3.8 35B we didn't get",
-      "url": "https://sevangelatos.github.io/spiruxbench-results/blog/",
-      "score": 7
+      "id": "50684551",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "score": 32
     },
     {
       "source": "hackernews",
-      "id": "50603421",
-      "title": "Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks",
-      "url": "https://www.taskless.io/",
-      "score": 7
+      "id": "50626772",
+      "title": "Ask HN: Everything will get breached. How do you limit the blast radius?",
+      "url": "https://news.ycombinator.com/item?id=50626772",
+      "score": 20
     },
     {
       "source": "hackernews",
-      "id": "50604195",
-      "title": "Show HN: Gall – Inkling 2 Mini on 24GB M2, frees RAM between messages",
-      "url": "https://github.com/ltrgoddard/gall",
-      "score": 7
+      "id": "50671974",
+      "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
+      "url": "https://news.ycombinator.com/item?id=50671974",
+      "score": 8
     },
     {
       "source": "hackernews",
-      "id": "50601881",
-      "title": "Show HN: Gitfold – every Git branch as a folder, ready in a second",
-      "url": "https://github.com/pkukielka/gitfold",
+      "id": "50694178",
+      "title": "Show HN: Brokenbox-a local environment to practice troubleshooting",
+      "url": "https://brokenbox.org",
       "score": 5
     },
     {
       "source": "hackernews",
-      "id": "50526444",
-      "title": "Claude's Workbench – Claude architects and reviews, local LLMs write the code",
-      "url": "https://github.com/a-schaefers/claudes-workbench",
+      "id": "50625336",
+      "title": "Show HN: Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+      "url": "https://harny.dev/",
       "score": 4
     },
     {
       "source": "hackernews",
-      "id": "50530840",
-      "title": "Show HN: Solipsist – Local Only Notes + Pi agents",
-      "url": "https://solipsist.sh/",
+      "id": "50656925",
+      "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+      "url": "https://github.com/graphvein/graphvein/",
       "score": 3
     },
     {
       "source": "hackernews",
-      "id": "50539204",
-      "title": "Show HN: DecksMD – local first, Markdown flashcards app and plugin for Obsidian",
-      "url": "https://decksmd.app/",
-      "score": 3
-    },
-    {
-      "source": "hackernews",
-      "id": "50615035",
-      "title": "Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine",
-      "url": "https://github.com/xhjkl/please",
+      "id": "50703466",
+      "title": "Making the Most of Small Context Windows in Local LLMs",
+      "url": "https://alex.kirk.at/2026/11/30/making-the-most-of-small-context-windows-in-local-llms/",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50570496",
-      "title": "I benchmarked 22 local LLMs looking for the Qwen 3.8 35B we didn't get",
-      "url": "https://sevangelatos.github.io/spiruxbench-results/blog/",
+      "id": "50689488",
+      "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
+      "url": "https://github.com/MrRetslav/veltra-public",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50570046",
-      "title": "Giraffebench 1.0 – The quality of local and cloud LLMs in a way you can see",
-      "url": "https://keno303.github.io/giraffebench/index.html",
+      "id": "50688570",
+      "title": "Local LLMs on 12 GB of VRAM: what fits and how fast",
+      "url": "https://thestacksentinel.com/lab/12gb-vram/",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50590286",
-      "title": "Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks",
-      "url": "https://arxiv.org/abs/2611.06257",
+      "id": "50683931",
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
+      "url": "https://compunity.ai/",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50594339",
-      "title": "Kvdiff – Local proxy showing the byte breaking your LLM prompt cache",
-      "url": "https://github.com/flipcyde101/kvdiff",
+      "id": "50688978",
+      "title": "Would you pay for a trip planner now that LLMs are free?",
+      "url": "https://news.ycombinator.com/item?id=50688978",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50595962",
-      "title": "Two Hands in a Local Box – SQLite state gating and negative provenance for LLMs",
-      "url": "https://github.com/HenryOscarArthurMcDonald/two-hands-local-box",
+      "id": "50685265",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "url": "https://calyban.com/",
       "score": 2
     },
     {
       "source": "hackernews",
-      "id": "50542464",
-      "title": "An agent skill for hill-climbing the speed of a local LLM server",
-      "url": "https://github.com/sybil-solutions/inference-optimisation-skil",
+      "id": "50656458",
+      "title": "Show HN: Hubris - Local like Obsidian, but real-time collaboration like Figma",
+      "url": "https://hubris.live/",
+      "score": 2
+    },
+    {
+      "source": "hackernews",
+      "id": "50690587",
+      "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+      "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50610623",
-      "title": "Show HN: Make small local LLMs reliable agents by moving planning into code",
-      "url": "https://github.com/ikaushik817-art/local-ai-tool-engine",
+      "id": "50631095",
+      "title": "Shop answers customers by itself,local LLM, no hosting, tunnel, tg and wa",
+      "url": "https://ownshopai.store/",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50532006",
-      "title": "Mino – Hackable ROS 2 robot with on-device stereo vision and a local LLM",
-      "url": "https://mino.bot",
+      "id": "50631026",
+      "title": "Show HN: Reverse-Specify Anything",
+      "url": "https://github.com/lyriks-io/lyriks-community",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50599916",
-      "title": "Honey, We Have Claude at Home",
-      "url": "https://yudhanjaya.com/docs/experiments/local-llms-experiments/",
+      "id": "50631689",
+      "title": "Vendor-neutral LLM harness with local-first support",
+      "url": "https://github.com/abadiape/llm-harness-lite",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50608905",
-      "title": "Show HN: PromptShield – Local reversible secret/PII redactor for LLM prompts",
-      "url": "https://hxu129.github.io/scholarcraft-tools/promptshield/index.html",
+      "id": "50705172",
+      "title": "I needed a tool to for an LLM the design of the app, so I made Mermaid Sketcher",
+      "url": "https://news.ycombinator.com/item?id=50705172",
       "score": 1
     },
     {
       "source": "hackernews",
-      "id": "50562818",
-      "title": "Show HN: Local Graph for Your Agents",
-      "url": "https://github.com/vmikhailov/cypher-mcp",
+      "id": "50669470",
+      "title": "ShrinkLoop – Local MLX proxy and RLVR/GRPO trainer for verifiable LLM tasks",
+      "url": "https://shrinkloop.com/demo",
+      "score": 1
+    },
+    {
+      "source": "hackernews",
+      "id": "50646555",
+      "title": "Six local-first Python engines for 10M-cell PII, LLM security and SEO",
+      "url": "https://www.sideprojectors.com/user/profile/288750",
       "score": 1
     }
   ]
